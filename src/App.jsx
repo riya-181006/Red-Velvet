@@ -106,10 +106,9 @@ export default function App() {
     <div className="app">
       <header className="app-head">
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
-          <path d="M16 3 C16 3 6 14 6 20 a10 10 0 0 0 20 0 C26 14 16 3 16 3 Z" fill="var(--period)" />
-          <ellipse cx="12.5" cy="20" rx="2" ry="3.4" fill="#ffffff" opacity="0.35" />
+           <path d="M16 3 C16 3 6 14 6 20 a10 10 0 0 0 20 0 C26 14 16 3 16 3 Z" fill="var(--period)" />
+           <ellipse cx="12.5" cy="20" rx="2" ry="3.4" fill="#ffffff" opacity="0.35" />
         </svg>
-        <h1>Red Velvet</h1>
       </header>
 
       <main>
